@@ -1,0 +1,11 @@
+.gradle/
+.idea/
+node_modules/
+build/
+app/build/
+local.properties
+*.iml
+/destiny-data.json*
+/www/destiny-data.json*
+/gradle/wrapper/*.jar
+!/gradle/wrapper/gradle-wrapper.jar

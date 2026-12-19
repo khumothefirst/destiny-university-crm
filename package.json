@@ -1,0 +1,18 @@
+{
+  "name": "destiny-university",
+  "version": "1.0.0",
+  "description": "This repository is also an Android Studio project. Open the project root in Android Studio, allow Gradle sync to finish, then run the `app` configuration on an emulator or Android phone.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/cli": "^9.0.0",
+    "@capacitor/core": "^9.0.0"
+  }
+}
